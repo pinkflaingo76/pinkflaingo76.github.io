@@ -1,0 +1,39 @@
+html {
+    --text: #040316;
+    --background: #d3d3d3;
+    --primary: #08054d;
+    --secondary: #393856;
+    --accent: #000000;
+}
+
+body {
+    color: var(--text);
+    background: var(--background);
+    font-family: "DM Serif Text";
+}
+
+h1,
+h2,
+h3 {
+    color: var(--primary);
+    font-family: "DM Serif Text";
+}
+
+p {
+    background: var(--accent);
+}
+
+li::marker {
+    color: var(--secondary);
+}
+
+img {
+    padding: 4px;
+    border: 4px solid var(--secondary);
+    border-radius: 16px;
+    background: var(--primary);
+}
+
+audio {
+    background: var(--secondary);
+}
